@@ -20,6 +20,7 @@ A custom ESP32 logger recorded temperatures from three K-type thermocouples at a
 
 ```text
 Kon-Tiki-Kiln-code/
+├── BioMassAdditionCode.ino
 ├── BioMassAdditionRule_Standalone.ino
 ├── README.md
 ├── requirements.txt
@@ -39,6 +40,7 @@ Kon-Tiki-Kiln-code/
 
 | File | Description |
 | --- | --- |
+| `BioMassAdditionCode.ino` | Archived field-logging firmware for three-probe temperature monitoring at 1 Hz, manual biomass-addition marking, local Wi-Fi dashboard and CSV logging |
 | `BioMassAdditionRule_Standalone.ino` | ESP32 monitoring firmware, thermal rule, dashboard and CSV logging |
 | `code/kontiki_core.py` | Shared loading, smoothing, rule, matching and scoring functions |
 | `code/biochar_pipeline.py` | Development-set analysis, descriptive statistics and figures |
